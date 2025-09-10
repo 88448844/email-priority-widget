@@ -1,0 +1,11 @@
+# Ignore the virtual environment
+venvwidget/
+
+# Ignore the secret configuration file
+config.ini
+
+# Ignore log files
+*.log
+
+# Ignore Python cache
+__pycache__/

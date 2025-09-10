@@ -1,0 +1,6 @@
+[GEMINI]
+api_key = YOUR_API_KEY_HERE
+
+[GMAIL]
+email_account = YOUR_GMAIL_ADDRESS_HERE
+password = YOUR_GMAIL_APP_PASSWORD_HERE
