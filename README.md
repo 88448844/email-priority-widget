@@ -2,8 +2,6 @@
 
 A simple, elegant desktop widget that uses AI to analyze and prioritize your recent emails, displaying the most important ones directly on your screen.
 
-![Widget Screenshot](https://i.imgur.com/YOUR_SCREENSHOT.png) <!-- Placeholder -->
-
 ## Features
 
 - **Always-on-Top Interface:** Sits on your desktop like a native widget.
@@ -12,6 +10,15 @@ A simple, elegant desktop widget that uses AI to analyze and prioritize your rec
 - **Secure:** Your credentials are kept locally in a `config.ini` file that is never uploaded to Git.
 - **Easy Refresh:** A refresh button allows you to re-fetch and re-analyze your emails at any time.
 - **Robust Logging:** Creates a `widget.log` file for easy debugging.
+
+## Prerequisites
+
+Before you begin, ensure you have the following installed and set up:
+
+- Python 3.7+
+- `pip` (Python's package installer)
+- Git
+- A Google Account for Gmail and for generating a Gemini API key.
 
 ## Setup Instructions
 
